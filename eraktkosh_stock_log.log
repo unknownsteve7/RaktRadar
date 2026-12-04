@@ -8425,3 +8425,39 @@
 2026-12-02 21:56:39,829 - INFO - Logout completed successfully
 2026-12-02 21:56:39,829 - INFO - Connection closed successfully
 2026-12-02 21:56:39,829 - INFO - Loaded 1 file(s) into RAKTRADAR.RAW.BLOOD_STOCK.
+2026-12-04 01:22:19,881 - INFO - Loaded master data from cache.
+2026-12-04 01:22:19,881 - INFO - Fetching 781 districts...
+2026-12-04 01:23:56,371 - INFO - Collection complete. Extracted 4785 blood bank records from 781/781 districts to blood_data_20261204_012219.ndjson.gz.
+2026-12-04 01:23:58,868 - INFO - outbound HTTP call method=PUT host=169.254.169.254 path=/latest/api/token
+2026-12-04 01:23:58,870 - INFO - HTTP response status=200
+2026-12-04 01:23:58,871 - INFO - outbound HTTP call method=GET host=169.254.169.254 path=/latest/meta-data/placement/region
+2026-12-04 01:23:58,872 - INFO - HTTP response status=200
+2026-12-04 01:23:58,874 - INFO - outbound HTTP call method=PUT host=169.254.169.254 path=/latest/api/token
+2026-12-04 01:23:58,874 - INFO - HTTP response status=200
+2026-12-04 01:23:58,875 - INFO - outbound HTTP call method=GET host=169.254.169.254 path=/latest/meta-data/iam/security-credentials/
+2026-12-04 01:23:58,876 - INFO - HTTP response status=404
+2026-12-04 01:23:58,876 - WARNING - received 404 from IMDS when loading profile information. Hint: This instance may not have an IAM role associated.
+2026-12-04 01:23:58,880 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-04 01:23:58,880 - INFO - Starting Snowflake login process
+2026-12-04 01:23:58,880 - INFO - Making Snowflake login request login_url=https://ZABGYTC-XJ78708.snowflakecomputing.com/session/v1/login-request
+2026-12-04 01:23:58,881 - INFO - outbound HTTP call method=POST path=/session/v1/login-request attempt=1
+2026-12-04 01:23:59,859 - INFO - Snowflake login completed successfully session_id=4447928264065038 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.43.102
+2026-12-04 01:23:59,947 - INFO - Executing sync query request_id=cdc3673a-9a3c-4d90-85ac-d73e05e13926
+2026-12-04 01:23:59,947 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 01:24:00,737 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-04 01:24:00,739 - INFO - outbound HTTP call method=HEAD path=azure-transfer attempt=1
+2026-12-04 01:24:01,911 - INFO - HTTP response status=404
+2026-12-04 01:24:01,911 - INFO - outbound HTTP call method=PUT path=3kuegpsfcb1stg.blob.core.windows.net/stageszze0bb04ae-2f95-45b3-9cf6-529ff84463de/2026/12/04/blood_data_20261204_012219.ndjson.gz attempt=1
+2026-12-04 01:24:03,147 - INFO - HTTP response status=201
+2026-12-04 01:24:03,148 - INFO - PUT blood_data_20261204_012219.ndjson.gz -> @RAKTRADAR.RAW.RAKT_STAGE/2026/12/04/: [('blood_data_20261204_012219.ndjson.gz', 'blood_data_20261204_012219.ndjson.gz', 642174, 642176, 'GZIP', 'GZIP', 'UPLOADED', '')]
+2026-12-04 01:24:03,149 - INFO - Executing sync query request_id=47da5b7c-5568-4911-bf7b-96ccac3b52c0
+2026-12-04 01:24:03,149 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 01:24:09,428 - INFO - COPY result: ('rakt_stage/2026/12/04/blood_data_20261204_012219.ndjson.gz', 'LOADED', 4785, 4785, 1, 0, None, None, None, None)
+2026-12-04 01:24:09,428 - INFO - Closing connection
+2026-12-04 01:24:09,428 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-04 01:24:09,650 - INFO - Initiating session logout
+2026-12-04 01:24:09,651 - INFO - outbound HTTP call method=POST path=/session attempt=1
+2026-12-04 01:24:09,936 - INFO - Session logout completed successfully
+2026-12-04 01:24:09,936 - INFO - Logout completed successfully
+2026-12-04 01:24:09,936 - INFO - Connection closed successfully
+2026-12-04 01:24:09,936 - INFO - Loaded 1 file(s) into RAKTRADAR.RAW.BLOOD_STOCK.
