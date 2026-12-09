@@ -8592,3 +8592,24 @@
 2026-12-08 11:11:24,211 - INFO - Logout completed successfully
 2026-12-08 11:11:24,211 - INFO - Connection closed successfully
 2026-12-08 11:11:24,212 - INFO - Loaded 1 file(s) into RAKTRADAR.RAW.BLOOD_STOCK.
+2026-12-09 11:52:52,751 - INFO - Loaded master data from cache.
+2026-12-09 11:52:52,751 - INFO - Fetching 781 districts...
+2026-12-09 11:54:30,204 - INFO - Collection complete. Extracted 4737 blood bank records from 781/781 districts to blood_data_20261209_115252.ndjson.gz.
+2026-12-09 11:54:31,640 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-09 11:54:31,640 - INFO - building a new HTTP client proxy_mode=env
+2026-12-09 11:54:31,642 - INFO - Starting Snowflake login process
+2026-12-09 11:54:31,642 - INFO - Making Snowflake login request login_url=https://ZABGYTC-XJ78708.snowflakecomputing.com/session/v1/login-request
+2026-12-09 11:54:31,647 - WARNING - received 404 from IMDS when loading profile information. Hint: This instance may not have an IAM role associated.
+2026-12-09 11:54:32,492 - INFO - Snowflake login completed successfully session_id=4447928264343562 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-09 11:54:32,583 - INFO - Executing sync query request_id=a6904b85-f412-4dd4-b461-9a92fbe05cb2
+2026-12-09 11:54:33,329 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-09 11:54:35,567 - INFO - PUT blood_data_20261209_115252.ndjson.gz -> @RAKTRADAR.RAW.RAKT_STAGE/2026/12/09/: [('blood_data_20261209_115252.ndjson.gz', 'blood_data_20261209_115252.ndjson.gz', 634223, 634224, 'GZIP', 'GZIP', 'UPLOADED', '')]
+2026-12-09 11:54:35,568 - INFO - Executing sync query request_id=bd2bc692-1032-450a-8d0c-4bd64ed025cf
+2026-12-09 11:54:37,618 - INFO - COPY result: ('rakt_stage/2026/12/09/blood_data_20261209_115252.ndjson.gz', 'LOADED', 4737, 4737, 1, 0, None, None, None, None)
+2026-12-09 11:54:37,619 - INFO - Closing connection
+2026-12-09 11:54:37,619 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-09 11:54:37,830 - INFO - Initiating session logout
+2026-12-09 11:54:38,103 - INFO - Session logout completed successfully
+2026-12-09 11:54:38,103 - INFO - Logout completed successfully
+2026-12-09 11:54:38,103 - INFO - Connection closed successfully
+2026-12-09 11:54:38,103 - INFO - Loaded 1 file(s) into RAKTRADAR.RAW.BLOOD_STOCK.
