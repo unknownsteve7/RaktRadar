@@ -8613,3 +8613,26 @@
 2026-12-09 11:54:38,103 - INFO - Logout completed successfully
 2026-12-09 11:54:38,103 - INFO - Connection closed successfully
 2026-12-09 11:54:38,103 - INFO - Loaded 1 file(s) into RAKTRADAR.RAW.BLOOD_STOCK.
+2026-12-10 14:45:45,047 - INFO - Loaded master data from cache.
+2026-12-10 14:45:45,047 - INFO - Fetching 781 districts...
+2026-12-10 14:47:16,180 - INFO - Collection complete. Extracted 4742 blood bank records from 781/781 districts to blood_data_20261210_144545.ndjson.gz.
+2026-12-10 14:47:17,432 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-10 14:47:17,432 - INFO - building a new HTTP client proxy_mode=env
+2026-12-10 14:47:17,437 - INFO - Starting Snowflake login process
+2026-12-10 14:47:17,437 - INFO - Making Snowflake login request login_url=https://ZABGYTC-XJ78708.snowflakecomputing.com/session/v1/login-request
+2026-12-10 14:47:17,440 - WARNING - failed to load region from IMDS err=failed to load IMDS session token: service error: invalid token (FailedToLoadToken(FailedToLoadToken { source: ServiceError(ServiceError { source: TokenError { kind: InvalidToken }, raw: Response { status: StatusCode(411), headers: {"content-type": "text/html; charset=us-ascii", "date": "Thu, 10 Dec 2026 14:47:17 GMT", "connection": "close", "content-length": "344"}, body: SdkBody { inner: Once(Some(b"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\">\r\n<HTML><HEAD><TITLE>Length Required</TITLE>\r\n<META HTTP-EQUIV=\"Content-Type\" Content=\"text/html; charset=us-ascii\"></HEAD>\r\n<BODY><h2>Length Required</h2>\r\n<hr><p>HTTP Error 411. The request must be chunked or have a content length.</p>\r\n</BODY></HTML>\r\n")), retryable: true }, extensions: Extensions { extensions_02x: Extensions, extensions_1x: Extensions } } }) }))
+2026-12-10 14:47:17,442 - WARNING - failed to load region from IMDS err=failed to load IMDS session token: service error: invalid token (FailedToLoadToken(FailedToLoadToken { source: ServiceError(ServiceError { source: TokenError { kind: InvalidToken }, raw: Response { status: StatusCode(411), headers: {"content-type": "text/html; charset=us-ascii", "date": "Thu, 10 Dec 2026 14:47:17 GMT", "connection": "close", "content-length": "344"}, body: SdkBody { inner: Once(Some(b"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\">\r\n<HTML><HEAD><TITLE>Length Required</TITLE>\r\n<META HTTP-EQUIV=\"Content-Type\" Content=\"text/html; charset=us-ascii\"></HEAD>\r\n<BODY><h2>Length Required</h2>\r\n<hr><p>HTTP Error 411. The request must be chunked or have a content length.</p>\r\n</BODY></HTML>\r\n")), retryable: true }, extensions: Extensions { extensions_02x: Extensions, extensions_1x: Extensions } } }) }))
+2026-12-10 14:47:17,451 - WARNING - provider failed to provide credentials provider=Ec2InstanceMetadata error=an error occurred while loading credentials: failed to load IMDS session token: service error: invalid token (ProviderError(ProviderError { source: FailedToLoadToken(FailedToLoadToken { source: ServiceError(ServiceError { source: TokenError { kind: InvalidToken }, raw: Response { status: StatusCode(411), headers: {"content-type": "text/html; charset=us-ascii", "date": "Thu, 10 Dec 2026 14:47:17 GMT", "connection": "close", "content-length": "344"}, body: SdkBody { inner: Once(Some(b"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\">\r\n<HTML><HEAD><TITLE>Length Required</TITLE>\r\n<META HTTP-EQUIV=\"Content-Type\" Content=\"text/html; charset=us-ascii\"></HEAD>\r\n<BODY><h2>Length Required</h2>\r\n<hr><p>HTTP Error 411. The request must be chunked or have a content length.</p>\r\n</BODY></HTML>\r\n")), retryable: true }, extensions: Extensions { extensions_02x: Extensions, extensions_1x: Extensions } } }) }) }))
+2026-12-10 14:47:18,347 - INFO - Snowflake login completed successfully session_id=4447928264388638 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-10 14:47:18,369 - INFO - Executing sync query request_id=f8d722c1-491e-49d8-8d23-d912b78d467b
+2026-12-10 14:47:19,022 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-10 14:47:21,375 - INFO - PUT blood_data_20261210_144545.ndjson.gz -> @RAKTRADAR.RAW.RAKT_STAGE/2026/12/10/: [('blood_data_20261210_144545.ndjson.gz', 'blood_data_20261210_144545.ndjson.gz', 634688, 634704, 'GZIP', 'GZIP', 'UPLOADED', '')]
+2026-12-10 14:47:21,376 - INFO - Executing sync query request_id=05897b0a-095d-4a26-bcab-224215c6d17e
+2026-12-10 14:47:25,177 - INFO - COPY result: ('rakt_stage/2026/12/10/blood_data_20261210_144545.ndjson.gz', 'LOADED', 4742, 4742, 1, 0, None, None, None, None)
+2026-12-10 14:47:25,178 - INFO - Closing connection
+2026-12-10 14:47:25,178 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-10 14:47:25,446 - INFO - Initiating session logout
+2026-12-10 14:47:25,659 - INFO - Session logout completed successfully
+2026-12-10 14:47:25,659 - INFO - Logout completed successfully
+2026-12-10 14:47:25,659 - INFO - Connection closed successfully
+2026-12-10 14:47:25,660 - INFO - Loaded 1 file(s) into RAKTRADAR.RAW.BLOOD_STOCK.
